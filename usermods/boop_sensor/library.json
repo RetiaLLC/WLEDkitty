@@ -1,0 +1,4 @@
+{
+  "name": "boop_sensor",
+  "build": { "libArchive": false, "srcFilter": ["+<*.cpp>", "-<test/>"] }
+}
